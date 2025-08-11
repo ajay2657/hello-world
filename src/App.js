@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <h1>Hello World!</h1>
+        <h1>Hello AJAY!</h1>
         <p>Welcome to my first React app</p>
         <p>Current time: {new Date().toLocaleString()}</p>
       </header>
